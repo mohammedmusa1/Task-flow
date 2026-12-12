@@ -1,0 +1,55 @@
+
+# AI tools - exclude completely
+/.agents/
+/.claude/
+/.codex/
+/.copilot/
+/.cursor/
+/.gemini/
+/.opencode/
+/.mcp.json
+/opencode.jsonc
+
+# AI models
+/models/
+**/models/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+**/dist/
+build/
+
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
